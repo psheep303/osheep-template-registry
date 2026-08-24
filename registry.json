@@ -1,4 +1,16 @@
 {
-  "version": "1",
-  "templates": []
+    "version": "1",
+    "templates": [
+        {
+            "id": "osheep-basic",
+            "name": "Osheep Basic",
+            "description": "osheep basic 是一个基础的 AI 编程工作流。用户输入开发任务后，由 Codex 执行任务并运行测试；测试通过后可输入 Commit 消息提交代码，测试失败时则进入修正流程，修正完成后重新执行任务。\n该工作流适合用于日常代码修改、测试验证和可选的 Git 提交。",
+            "source": {
+                "type": "github",
+                "repo": "psheep303/osheep-template",
+                "path": "osheep-basic"
+            },
+            "version": "1.0.0"
+        }
+    ]
 }
